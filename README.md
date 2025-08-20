@@ -5,6 +5,8 @@ Designed as a **professional, government-grade, SOC-style interface** that conso
 
 **Treat this project as a work-in-progress and DO NOT use in production-ready scenarios!**
 
+Live demo available at: https://dash-demo.albertg.site/
+
 ---
 ## How to setup on your own environment
 
