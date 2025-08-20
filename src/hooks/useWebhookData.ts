@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 
-const WEBHOOK_BASE_URL = import.meta.env.VITE_N8N_WEBHOOK_BASE || 'https://n8n.alberyt.xyz/webhook/6c558a59-83b1-4552-963b-7c5fc71e9185';
+const WEBHOOK_BASE_URL = import.meta.env.VITE_N8N_WEBHOOK_BASE;
 const POLLING_INTERVAL = 30000; // 30 seconds
 
 export interface LocationEntry {
