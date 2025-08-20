@@ -6,6 +6,26 @@ Designed as a **professional, government-grade, SOC-style interface** that conso
 **Treat this project as a work-in-progress and DO NOT use in production-ready scenarios!**
 
 ---
+## How to setup on your own environment
+
+```bash
+# Clone the repo locally
+git clone https://github.com/Albert-4096/dashboard-demo.git
+
+# Change the active directory
+cd dashboard-demo
+
+# Install npm dependencies & create the dist directory
+npm i && npm run build
+
+# Initiate the docker container (you only need to do this once)
+docker compose up -d
+
+# Whenever you want to restart the container and rebuild the dashboard, run
+./restart.sh
+```
+
+---
 
 ## ✨ Features
 
