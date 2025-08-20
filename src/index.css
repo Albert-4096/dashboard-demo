@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Palantir-style SOC Dashboard Design System */
+
+@layer base {
+  :root {
+    /* Base color palette */
+    --palantir-navy: 202 60% 9%;
+    --palantir-navy-light: 202 35% 15%;
+    --palantir-navy-lighter: 202 25% 20%;
+    --palantir-purple: 258 78% 58%;
+    --palantir-purple-light: 258 78% 68%;
+    --palantir-green: 142 69% 58%;
+    --palantir-red: 0 84% 60%;
+    --palantir-amber: 43 96% 56%;
+    
+    /* Semantic color mapping */
+    --background: var(--palantir-navy);
+    --foreground: 210 40% 98%;
+
+    --card: var(--palantir-navy-light);
+    --card-foreground: 210 40% 95%;
+    --card-border: var(--palantir-navy-lighter);
+
+    --panel: var(--palantir-navy-light);
+    --panel-foreground: 210 40% 95%;
+    --panel-border: var(--palantir-navy-lighter);
+
+    --primary: var(--palantir-purple);
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: var(--palantir-navy-lighter);
+    --secondary-foreground: 210 40% 90%;
+
+    --accent: var(--palantir-purple-light);
+    --accent-foreground: 0 0% 100%;
+
+    --success: var(--palantir-green);
+    --success-foreground: 0 0% 100%;
+
+    --warning: var(--palantir-amber);
+    --warning-foreground: 0 0% 0%;
+
+    --destructive: var(--palantir-red);
+    --destructive-foreground: 0 0% 100%;
+
+    --muted: var(--palantir-navy-lighter);
+    --muted-foreground: 210 20% 65%;
+
+    --border: var(--palantir-navy-lighter);
+    --input: var(--palantir-navy-lighter);
+    --ring: var(--palantir-purple);
+
+    --radius: 1rem;
+    --radius-lg: 1.5rem;
+
+    /* Data visualization colors */
+    --chart-1: var(--palantir-purple);
+    --chart-2: var(--palantir-green);
+    --chart-3: var(--palantir-amber);
+    --chart-4: 195 100% 50%;
+    --chart-5: 340 75% 55%;
+
+    /* Status colors */
+    --status-online: var(--palantir-green);
+    --status-offline: var(--palantir-red);
+    --status-warning: var(--palantir-amber);
+
+    /* Glassmorphism effect */
+    --glass-bg: hsla(var(--palantir-navy-light), 0.8);
+    --glass-border: hsla(var(--palantir-purple), 0.2);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply text-foreground;
+  }
+
+  /* Custom scrollbar for dark theme */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--muted));
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--primary));
+    border-radius: 3px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--primary) / 0.8);
+  }
+
+  /* Animation classes */
+  .fade-in {
+    animation: fadeIn 0.3s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Glassmorphism utilities */
+  .glass {
+    background: hsla(var(--card), 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+}
