@@ -5,7 +5,7 @@ Designed as a **professional, government-grade, SOC-style interface** that conso
 
 **Treat this project as a work-in-progress and DO NOT use in production-ready scenarios!**
 
-Live demo available at: https://dash-demo.albertg.site/
+Live demo available at: https://dash-demo.alberyt.xyz/
 
 ---
 ## How to setup on your own environment
@@ -90,3 +90,5 @@ These are also what visitors see by default.
 ## 📜 License
 
 MIT © 2025 — Developed as part of a personal portfolio & automation project.
+
+Made by [Albert Gabor](https://alberyt.xyz/).
