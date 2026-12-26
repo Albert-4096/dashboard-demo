@@ -27,6 +27,10 @@ const Dashboard = () => {
           <MusicPanel />
           <SystemPanel />
         </div>
+
+        <footer className="mt-8 text-center text-sm text-muted-foreground">
+          Made by <a href="https://alberyt.xyz/" className="inline-block py-3 text-foreground underline underline-offset-4">Albert Gabor</a>
+        </footer>
       </div>
     </div>
   );
